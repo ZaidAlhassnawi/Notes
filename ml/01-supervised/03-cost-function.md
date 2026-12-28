@@ -31,3 +31,7 @@ Each w is a different line. The best w is at the bottom of the U.
 - The cost function does not find w and b. It only measures them.
   The learning algorithm (gradient descent) does the search.
 - We don't want small w and b. We want the w and b that give the smallest cost.
+
+## Code
+Loop version with tests, and the cost curve:
+[ml-from-scratch / univariate linear regression](https://github.com/ZaidAlhassnawi/ml-from-scratch/blob/main/01-univariate-linear-regression/linear_regression.ipynb)
